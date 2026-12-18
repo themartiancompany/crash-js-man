@@ -126,6 +126,21 @@ See also
 External Resources
 ==================
 
+.. [1]  `Ethereum Virtual Machine File System`_
+
+
+.. [2]  `Ur`_
+
+
+.. [3]  `Pub`_
+
+
+.. [4]  `Aspe`_
+
+
+.. [5]  `EVM OpenPGP Key Server`_
+
+
 .. [6]  `Library documentation`_
 
 
