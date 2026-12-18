@@ -10,22 +10,22 @@
      https://crash-gpg.man.humaninstrumentalityproject.org/libcrash-gpg.html
 .. |libevm| replace:: **libevm**
 .. _libevm:
-     libevm.man.humaninstrumentalityproject.org/libevm.html
+     https://libevm.man.humaninstrumentalityproject.org/libevm.html
 .. _Library documentation:
-     crash-js.docs.humaninstrumentalityproject.org
+     https://crash-js.docs.humaninstrumentalityproject.org
 .. _Crash Bash library documentation:
-     crash-bash.docs.humaninstrumentalityproject.org
+     https://crash-bash.docs.humaninstrumentalityproject.org
 .. _Crash GPG library documentation:
-     crash-gpg.docs.humaninstrumentalityproject.org
+     https://crash-gpg.docs.humaninstrumentalityproject.org
 .. _LibEVM documentation:
-     libevm.docs.humaninstrumentalityproject.org
+     https://libevm.docs.humaninstrumentalityproject.org
 .. _Ethereum Virtual Machine File System:
-     evmfs.humaninstrumentalityproject.org
+     https://evmfs.humaninstrumentalityproject.org
 .. _Ur:
-     ur.humaninstrumentalityproject.org
+     https://ur.humaninstrumentalityproject.org
 .. _Pub:
-     pub.humaninstrumentalityproject.org
+     https://pub.humaninstrumentalityproject.org
 .. _Aspe:
-     aspe.humaninstrumentalityproject.org
+     https://aspe.humaninstrumentalityproject.org
 .. _EVM OpenPGP Key Server:
-     evm-openpgp-key-server.humaninstrumentalityproject.org
+     https://evm-openpgp-key-server.humaninstrumentalityproject.org
