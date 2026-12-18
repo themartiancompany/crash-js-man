@@ -122,13 +122,16 @@ See also
 External Resources
 ==================
 
-.. [1]  `Crash Javascript library documentation`_
+.. [1]  `Library documentation`_
 
 
-.. [2]  `Crash GPG library documentation`_
+.. [2]  `Crash Bash library documentation`_
 
 
-.. [3]  `LibEVM documentation`_
+.. [3]  `Crash GPG library documentation`_
+
+
+.. [4]  `LibEVM documentation`_
 
 
 .. include:: variables.rst
