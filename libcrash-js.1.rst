@@ -126,16 +126,16 @@ See also
 External Resources
 ==================
 
-.. [1]  `Library documentation`_
+.. [6]  `Library documentation`_
 
 
-.. [2]  `Crash Bash library documentation`_
+.. [7]  `Crash Bash library documentation`_
 
 
-.. [3]  `Crash GPG library documentation`_
+.. [8]  `Crash GPG library documentation`_
 
 
-.. [4]  `LibEVM documentation`_
+.. [9]  `LibEVM documentation`_
 
 
 .. include:: variables.rst
