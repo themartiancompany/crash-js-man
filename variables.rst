@@ -20,12 +20,12 @@
 .. _LibEVM documentation:
      https://libevm.docs.humaninstrumentalityproject.org
 .. _Ethereum Virtual Machine File System:
-     https://github.com/themartiancompany/evmfs
+     https://evmfs.humaninstrumentalityproject.org
 .. _Ur:
-     https://github.com/themartiancompany/ur
+     https://ur.humaninstrumentalityproject.org
 .. _Pub:
-     https://github.com/themartiancompany/pub
+     https://pub.humaninstrumentalityproject.org
 .. _Aspe:
-     https://github.com/themartiancompany/aspe
+     https://aspe.humaninstrumentalityproject.org
 .. _EVM OpenPGP Key Server:
-     https://github.com/themartiancompany/evm-openpgp-keyserver
+     https://evm-openpgp-key-server.humaninstrumentalityproject.org
